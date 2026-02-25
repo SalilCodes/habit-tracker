@@ -1,0 +1,10 @@
+﻿src/app/(auth)/login/page.tsx(4,26): error TS2307: Cannot find module '@/lib/supabaseClient' or its corresponding type declarations.
+src/app/(auth)/signup/page.tsx(4,26): error TS2307: Cannot find module '@/lib/supabaseClient' or its corresponding type declarations.
+src/app/dashboard/page.tsx(5,26): error TS2307: Cannot find module '@/lib/supabaseClient' or its corresponding type declarations.
+src/app/dashboard/page.tsx(6,124): error TS2307: Cannot find module '@/lib/api' or its corresponding type declarations.
+src/app/dashboard/page.tsx(51,38): error TS7006: Parameter 'log' implicitly has an 'any' type.
+src/components/HabitCard.tsx(6,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
+src/components/HabitCard.tsx(7,23): error TS2307: Cannot find module '@/lib/api' or its corresponding type declarations.
+src/components/TopSection.tsx(4,33): error TS2307: Cannot find module '@/lib/api' or its corresponding type declarations.
+src/components/WeeklyOverview.tsx(6,33): error TS2307: Cannot find module '@/lib/api' or its corresponding type declarations.
+src/components/WeeklyOverview.tsx(7,20): error TS2307: Cannot find module '@/lib/utils' or its corresponding type declarations.
